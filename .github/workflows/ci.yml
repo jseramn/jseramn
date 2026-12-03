@@ -15,6 +15,7 @@ jobs:
           python-version: '3.12'
       - name: Check published assets and public paths
         run: |
+          python scripts/publish_telemetry.py --check-public
           python - <<'PY'
           from pathlib import Path
           from xml.etree import ElementTree
@@ -29,7 +30,11 @@ jobs:
                   assert path.read_bytes().startswith(b"\x89PNG\r\n\x1a\n"), path
               else:
                   raise AssertionError(f"Unsupported README image: {path}")
-          for path in (Path("update-telemetry.bat"), Path("scripts/render_profile.py"), Path("render_token_card.py")):
+          for path in (Path("update-telemetry.bat"), Path("update-telemetry.sh"),
+                       Path("scripts/render_profile.py"), Path("scripts/publish_telemetry.py"),
+                       Path("render_token_card.py")):
               assert not re.search(r"C:[/\\]Users[/\\]|/c/Users/", path.read_text(), re.I), path
           print("Profile assets and paths verified")
           PY
+      - name: Check private telemetry publisher
+        run: python scripts/test_publish_telemetry.py

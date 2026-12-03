@@ -1,3 +1,4 @@
 @echo off
 cd /d "%~dp0"
-"%ProgramFiles%\Git\bin\bash.exe" update-telemetry.sh >> "%TEMP%\jseramn-telemetry.log" 2>&1
+python scripts\publish_telemetry.py %*
+exit /b %ERRORLEVEL%
