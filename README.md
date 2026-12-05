@@ -14,22 +14,22 @@
 <h2>Harnesses in my workflow</h2>
 <p><strong>4 active harnesses</strong> · Monthly tokens · December 2026</p>
 <p>
-<img src="assets/harness-codex.svg" width="268" height="56" alt="Codex: 694,310,810 tokens" />
-<img src="assets/harness-devin.svg" width="268" height="56" alt="Devin: 492,655,763 tokens" />
-<img src="assets/harness-grok.svg" width="268" height="56" alt="Grok Build: 360,052,120 tokens" />
+<img src="assets/harness-codex.svg" width="268" height="56" alt="Codex: 933,563,574 tokens" />
+<img src="assets/harness-devin.svg" width="268" height="56" alt="Devin: 557,589,881 tokens" />
+<img src="assets/harness-grok.svg" width="268" height="56" alt="Grok Build: 548,142,762 tokens" />
 <img src="assets/harness-antigravity.svg" width="268" height="56" alt="Antigravity: 182,379,611 tokens" />
 </p>
 <h2>Models in my workflow</h2>
-<p><strong>17 identified models</strong> · Monthly tokens · December 2026</p>
-<p><img src="assets/model-usage.svg" width="760" alt="Most used models. 17 identified models in December 2026, ranked by monthly tokens. gpt-5.6-luna: 444,720,338; grok-4.7: 351,198,014; swe-2-1-max: 329,009,062; swe-2-flash-max: 124,147,514; gemini-4-neon: 116,521,373; gpt-6.2-sol: 89,796,561; gpt-6.1-terra: 61,820,361; gpt-6-luna: 49,238,170; swe-2-flash-medium: 39,499,187; gpt-6-sol: 37,038,718; gemini-4-hydrogen: 26,650,466; gemini-4-hydrogen-tiered-xhigh: 20,361,677" /></p>
+<p><strong>20 identified models</strong> · Monthly tokens · December 2026</p>
+<p><img src="assets/model-usage.svg" width="760" alt="Most used models. 20 identified models in December 2026, ranked by monthly tokens. gpt-5.6-luna: 529,287,869; grok-4.7: 372,727,678; swe-2-1-max: 370,983,976; gpt-6-luna: 196,039,760; default: 144,744,924; swe-2-flash-max: 124,172,855; gemini-4-neon: 116,521,373; gpt-6.2-sol: 89,796,561; gpt-6.1-terra: 61,820,361; swe-2-flash-medium: 39,499,187; gpt-6-sol: 39,100,875; gemini-4-hydrogen: 26,650,466" /></p>
 <details>
-<summary>Explore all 17 models</summary>
-<p><img src="assets/model-breakdown.svg" width="760" alt="All identified models. 17 identified models in December 2026, ranked by monthly tokens. gpt-5.6-luna: 444,720,338; grok-4.7: 351,198,014; swe-2-1-max: 329,009,062; swe-2-flash-max: 124,147,514; gemini-4-neon: 116,521,373; gpt-6.2-sol: 89,796,561; gpt-6.1-terra: 61,820,361; gpt-6-luna: 49,238,170; swe-2-flash-medium: 39,499,187; gpt-6-sol: 37,038,718; gemini-4-hydrogen: 26,650,466; gemini-4-hydrogen-tiered-xhigh: 20,361,677; gemini-4-hydrogen-tiered-high: 18,095,169; gpt-6-astra: 9,805,179; grok-4.7-xhigh: 8,854,106; gpt-6.2-astra: 1,891,483; gemini-4-carbon: 750,926" /></p>
+<summary>Explore all 20 models</summary>
+<p><img src="assets/model-breakdown.svg" width="760" alt="All identified models. 20 identified models in December 2026, ranked by monthly tokens. gpt-5.6-luna: 529,287,869; grok-4.7: 372,727,678; swe-2-1-max: 370,983,976; gpt-6-luna: 196,039,760; default: 144,744,924; swe-2-flash-max: 124,172,855; gemini-4-neon: 116,521,373; gpt-6.2-sol: 89,796,561; gpt-6.1-terra: 61,820,361; swe-2-flash-medium: 39,499,187; gpt-6-sol: 39,100,875; gemini-4-hydrogen: 26,650,466; swe-2-max: 22,933,863; cursor-grok-4.6-high: 21,816,054; gemini-4-hydrogen-tiered-xhigh: 20,361,677; gemini-4-hydrogen-tiered-high: 18,095,169; gpt-6-astra: 13,272,895; grok-4.7-xhigh: 8,854,106; gpt-6.2-astra: 4,245,253; gemini-4-carbon: 750,926" /></p>
 </details>
-<p>Usage data from <a href="https://github.com/Javis603/token-monitor">Token Monitor</a> · 04 Dec 2026, 13:49 UTC</p>
+<p>Usage data from <a href="https://github.com/Javis603/token-monitor">Token Monitor</a> · 05 Dec 2026, 07:44 UTC</p>
 <p>
 <img src="assets/daily-tokens.svg" width="382" alt="Daily tokens. Peak on 03 Dec: 1,217,430,569 tokens." />
-<img src="assets/weekly-tokens.svg" width="382" alt="Weekly tokens. Peak on 23 Nov: 2,266,416,577 tokens." />
+<img src="assets/weekly-tokens.svg" width="382" alt="Weekly tokens. Peak on 30 Nov: 2,299,443,592 tokens." />
 <img src="assets/monthly-tokens.svg" width="382" alt="Monthly tokens. Peak on 01 Nov: 3,816,786,572 tokens." />
 </p>
 <details>
@@ -40,8 +40,8 @@
 </details>
 <details>
 <summary>Activity calendar and token totals</summary>
-<p><img src="assets/activity.svg" width="382" alt="Activity by day. 32 days with records. Outlined cells have no record." /></p>
-<p>227.1M today · 1.62B this month · 5.5B all time</p>
+<p><img src="assets/activity.svg" width="382" alt="Activity by day. 33 days with records. Outlined cells have no record." /></p>
+<p>155.2M today · 2.03B this month · 5.91B all time</p>
 </details>
 
 <h2>Toolbox</h2>
