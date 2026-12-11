@@ -25,7 +25,19 @@ utility_models = {"unknown", "compactor", "summarizer"}
 models = sorted(((k, v["tokens"]) for k, v in period.get("perModel", {}).items()
                  if k.lower() not in utility_models and v["tokens"] > 0),
                 key=lambda item: (-item[1], item[0]))
-names = {"devin":"Devin", "antigravity":"Antigravity", "codex":"Codex", "junie":"Junie", "hermes":"Hermes", "grok":"Grok Build", "kilo":"Kilo", "claude":"Claude Code", "opencode":"OpenCode"}
+names = {
+    "devin": "Devin",
+    "antigravity": "Antigravity",
+    "codex": "Codex",
+    "copilot": "GitHub Copilot",
+    "junie": "Junie",
+    "hermes": "Hermes",
+    "grok": "Grok Build",
+    "kilo": "Kilo",
+    "mistral": "Mistral Vibe",
+    "claude": "Claude Code",
+    "opencode": "OpenCode",
+}
 e = html.escape
 
 def compact(n):
@@ -78,8 +90,9 @@ def link(label, url):
 month = stamp.strftime("%B %Y")
 lookup = link("See all my Concord pull requests →", repo+"/pulls?q=is%3Apr+author%3Ajseramn")
 prs = [
-    ("412","Keep custom settings on reinstall","The Concord installer now preserves timeouts, disabled flags and other client settings."),
-    ("404","Connect coding harnesses across worktrees","I documented how Claude Code, Codex and OpenCode share a Concord workspace in T3 Code."),
+    ("411","Route cloud calls to the right workspace","Concord Cloud now uses workspace_id to route tool calls to the checkout they belong to, including linked worktrees."),
+    ("406","Add Cline harness support","Cline CLI, VS Code and JetBrains sessions can register identity, receive inbox messages and share workspace state through Concord."),
+    ("405","Keep inbox delivery live after resume","Claude Code monitors and rewake now follow the live session after /resume instead of serving the abandoned one."),
 ]
 rows = "\n".join(f'<li>{link(f"<strong>{title}</strong>",repo+"/pull/"+num)} · <code>#{num}</code><br />{desc}</li>' for num,title,desc in prs)
 badges = "\n".join(make_badge(c,t) for c,t in clients)
