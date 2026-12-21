@@ -90,9 +90,9 @@ def link(label, url):
 month = stamp.strftime("%B %Y")
 lookup = link("See all my Concord pull requests →", repo+"/pulls?q=is%3Apr+author%3Ajseramn")
 prs = [
+    ("493","Deliver inbox messages during busy turns","Devin hooks drain Concord inbox messages into additionalContext after tool calls and keep the turn open when a message arrives before Stop."),
+    ("491","Resume Codex threads without turn history","Codex resume now sends excludeTurns, keeping long rollouts from hydrating full turn history while preserving the live subscription."),
     ("411","Route cloud calls to the right workspace","Concord Cloud now uses workspace_id to route tool calls to the checkout they belong to, including linked worktrees."),
-    ("406","Add Cline harness support","Cline CLI, VS Code and JetBrains sessions can register identity, receive inbox messages and share workspace state through Concord."),
-    ("405","Keep inbox delivery live after resume","Claude Code monitors and rewake now follow the live session after /resume instead of serving the abandoned one."),
 ]
 rows = "\n".join(f'<li>{link(f"<strong>{title}</strong>",repo+"/pull/"+num)} · <code>#{num}</code><br />{desc}</li>' for num,title,desc in prs)
 badges = "\n".join(make_badge(c,t) for c,t in clients)
@@ -109,6 +109,7 @@ body = f'''<img src="assets/banner.png" alt="Coding harness streams converge int
 
 <h1>I build tools for coding harnesses.</h1>
 <p>Most of my client work and product development happens in private. In public, I contribute to {link("Concord MCP",repo)}, to help developers coordinate work across coding harnesses.</p>
+<p>Portfolio: {link("jseramn.tech", "https://jseramn.tech")}</p>
 
 <h2>Open source contributions</h2>
 <p><strong>Concord MCP</strong> · Selected merged pull requests</p>
