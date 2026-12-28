@@ -16,38 +16,38 @@
 <h2>Harnesses in my workflow</h2>
 <p><strong>8 active harnesses</strong> · Monthly tokens · December 2026</p>
 <p>
-<img src="assets/harness-devin.svg" width="268" height="56" alt="Devin: 2,911,952,847 tokens" />
-<img src="assets/harness-codex.svg" width="268" height="56" alt="Codex: 1,820,286,991 tokens" />
-<img src="assets/harness-opencode.svg" width="268" height="56" alt="OpenCode: 910,803,796 tokens" />
-<img src="assets/harness-grok.svg" width="268" height="56" alt="Grok Build: 532,315,004 tokens" />
-<img src="assets/harness-antigravity.svg" width="268" height="56" alt="Antigravity: 271,184,345 tokens" />
+<img src="assets/harness-devin.svg" width="268" height="56" alt="Devin: 2,912,428,672 tokens" />
+<img src="assets/harness-codex.svg" width="268" height="56" alt="Codex: 1,823,225,465 tokens" />
+<img src="assets/harness-opencode.svg" width="268" height="56" alt="OpenCode: 919,930,986 tokens" />
+<img src="assets/harness-grok.svg" width="268" height="56" alt="Grok Build: 533,746,716 tokens" />
+<img src="assets/harness-antigravity.svg" width="268" height="56" alt="Antigravity: 319,874,093 tokens" />
 <img src="assets/harness-hermes.svg" width="268" height="56" alt="Hermes: 14,085,558 tokens" />
 <img src="assets/harness-copilot.svg" width="268" height="56" alt="GitHub Copilot: 11,867,634 tokens" />
 <img src="assets/harness-junie.svg" width="268" height="56" alt="Junie: 403,413 tokens" />
 </p>
 <h2>Models in my workflow</h2>
 <p><strong>39 identified models</strong> · Monthly tokens · December 2026</p>
-<p><img src="assets/model-usage.svg" width="760" alt="Most used models. 39 identified models in December 2026, ranked by monthly tokens. swe-2-1-max: 1,500,086,007; swe-2-flash-max: 680,440,850; deepseek-v4.1-flash: 634,558,490; gpt-6-luna: 567,224,702; gpt-5.6-luna: 529,287,869; grok-4.7: 453,480,390; gpt-6.2-sol: 422,960,137; swe-2-high: 257,857,578; gemini-4-neon: 153,698,906; deepseek-v4.1-flash-fast: 150,124,215; gpt-6.3-astra: 140,591,643; swe-2-1: 137,136,263" /></p>
+<p><img src="assets/model-usage.svg" width="760" alt="Most used models. 39 identified models in December 2026, ranked by monthly tokens. swe-2-1-max: 1,500,086,007; swe-2-flash-max: 680,440,850; deepseek-v4.1-flash: 643,685,680; gpt-6-luna: 569,454,519; gpt-5.6-luna: 529,287,869; grok-4.7: 454,912,102; gpt-6.2-sol: 422,960,137; swe-2-high: 257,857,578; gemini-4-neon: 166,676,836; deepseek-v4.1-flash-fast: 150,124,215; gpt-6.3-astra: 140,771,393; swe-2-1: 137,136,263" /></p>
 <details>
 <summary>Explore all 39 models</summary>
-<p><img src="assets/model-breakdown.svg" width="760" alt="All identified models. 39 identified models in December 2026, ranked by monthly tokens. swe-2-1-max: 1,500,086,007; swe-2-flash-max: 680,440,850; deepseek-v4.1-flash: 634,558,490; gpt-6-luna: 567,224,702; gpt-5.6-luna: 529,287,869; grok-4.7: 453,480,390; gpt-6.2-sol: 422,960,137; swe-2-high: 257,857,578; gemini-4-neon: 153,698,906; deepseek-v4.1-flash-fast: 150,124,215; gpt-6.3-astra: 140,591,643; swe-2-1: 137,136,263; swe-2-1-high: 134,279,815; swe-2-1-medium: 125,795,772; default: 72,372,462; deepseek-v4.1-flash-free: 66,333,441; gpt-6.1-terra: 61,820,361; gemini-4-helium: 50,014,629; swe-2-flash-medium: 48,159,986; gpt-6.2-astra: 43,465,254; gpt-6-sol: 39,100,875; subq-savant-1.4-free: 37,959,109; gemini-4-hydrogen: 26,650,466; swe-2-max: 22,933,863; minimax-m4: 21,745,185; gemini-4-hydrogen-tiered-xhigh: 20,361,677; gemini-4-hydrogen-tiered-high: 19,707,741; gpt-6-astra: 13,272,895; cursor-grok-4.6-high: 10,908,027; mai-code-2-flash: 9,860,005; upstage/solar-mini-4-5:free: 5,212,630; codex-auto-review: 4,570,884; grok-4.7-xhigh: 4,427,053; gemini-4-neon-high: 1,944,613; grok-4-7-medium: 1,883,968; gemini-4-neon-medium: 1,434,132; gemini-4-carbon: 750,926; junie-lite/gpt-6-luna: 403,413; mimo-v2.6-flash-free: 83,356" /></p>
+<p><img src="assets/model-breakdown.svg" width="760" alt="All identified models. 39 identified models in December 2026, ranked by monthly tokens. swe-2-1-max: 1,500,086,007; swe-2-flash-max: 680,440,850; deepseek-v4.1-flash: 643,685,680; gpt-6-luna: 569,454,519; gpt-5.6-luna: 529,287,869; grok-4.7: 454,912,102; gpt-6.2-sol: 422,960,137; swe-2-high: 257,857,578; gemini-4-neon: 166,676,836; deepseek-v4.1-flash-fast: 150,124,215; gpt-6.3-astra: 140,771,393; swe-2-1: 137,136,263; swe-2-1-high: 134,279,815; swe-2-1-medium: 125,795,772; gemini-4-helium: 85,726,447; default: 72,372,462; deepseek-v4.1-flash-free: 66,333,441; gpt-6.1-terra: 61,820,361; swe-2-flash-medium: 48,635,811; gpt-6.2-astra: 43,465,254; gpt-6-sol: 39,100,875; subq-savant-1.4-free: 37,959,109; gemini-4-hydrogen: 26,650,466; swe-2-max: 22,933,863; minimax-m4: 21,745,185; gemini-4-hydrogen-tiered-xhigh: 20,361,677; gemini-4-hydrogen-tiered-high: 19,707,741; gpt-6-astra: 13,272,895; cursor-grok-4.6-high: 10,908,027; mai-code-2-flash: 9,860,005; upstage/solar-mini-4-5:free: 5,212,630; codex-auto-review: 5,099,791; grok-4.7-xhigh: 4,427,053; gemini-4-neon-high: 1,944,613; grok-4-7-medium: 1,883,968; gemini-4-neon-medium: 1,434,132; gemini-4-carbon: 750,926; junie-lite/gpt-6-luna: 403,413; mimo-v2.6-flash-free: 83,356" /></p>
 </details>
-<p>Usage data from <a href="https://github.com/Javis603/token-monitor">Token Monitor</a> · 28 Dec 2026, 01:17 UTC</p>
+<p>Usage data from <a href="https://github.com/Javis603/token-monitor">Token Monitor</a> · 28 Dec 2026, 14:29 UTC</p>
 <p>
-<img src="assets/daily-tokens.svg" width="382" alt="Daily tokens. Peak on 21 Dec: 314,568,498 tokens." />
+<img src="assets/daily-tokens.svg" width="382" alt="Daily tokens. Peak on 21 Dec: 313,266,637 tokens." />
 <img src="assets/weekly-tokens.svg" width="382" alt="Weekly tokens. Peak on 30 Nov: 2,812,523,151 tokens." />
-<img src="assets/monthly-tokens.svg" width="382" alt="Monthly tokens. Peak on 01 Dec: 6,472,899,588 tokens." />
+<img src="assets/monthly-tokens.svg" width="382" alt="Monthly tokens. Peak on 01 Dec: 6,535,562,537 tokens." />
 </p>
 <details>
 <summary>Show estimated costs · daily, weekly and monthly</summary>
-<p><img src="assets/daily-cost.svg" width="382" alt="Estimated daily cost. Peak on 24 Dec: USD 73.90." />
+<p><img src="assets/daily-cost.svg" width="382" alt="Estimated daily cost. Peak on 24 Dec: USD 74.36." />
 <img src="assets/weekly-cost.svg" width="382" alt="Estimated weekly cost. Peak on 23 Nov: USD 570.73." />
 <img src="assets/monthly-cost.svg" width="382" alt="Estimated monthly cost. Peak on 01 Nov: USD 871.33." /></p>
 </details>
 <details>
 <summary>Activity calendar and token totals</summary>
-<p><img src="assets/activity.svg" width="382" alt="Activity by day. 46 days with records. Outlined cells have no record." /></p>
-<p>0 today · 6.54B this month · 10.42B all time</p>
+<p><img src="assets/activity.svg" width="382" alt="Activity by day. 48 days with records. Outlined cells have no record." /></p>
+<p>7.8M today · 6.6B this month · 10.48B all time</p>
 </details>
 
 <h2>Toolbox</h2>
