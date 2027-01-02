@@ -16,21 +16,21 @@
 <h2>Harnesses in my workflow</h2>
 <p><strong>6 active harnesses</strong> · Monthly tokens · January 2027</p>
 <p>
-<img src="assets/harness-grok.svg" width="268" height="56" alt="Grok Build: 56,680,805 tokens" />
-<img src="assets/harness-antigravity.svg" width="268" height="56" alt="Antigravity: 54,304,078 tokens" />
-<img src="assets/harness-copilot.svg" width="268" height="56" alt="GitHub Copilot: 53,836,171 tokens" />
+<img src="assets/harness-grok.svg" width="268" height="56" alt="Grok Build: 63,122,853 tokens" />
+<img src="assets/harness-antigravity.svg" width="268" height="56" alt="Antigravity: 58,405,977 tokens" />
+<img src="assets/harness-copilot.svg" width="268" height="56" alt="GitHub Copilot: 57,644,762 tokens" />
 <img src="assets/harness-opencode.svg" width="268" height="56" alt="OpenCode: 21,245,891 tokens" />
 <img src="assets/harness-codex.svg" width="268" height="56" alt="Codex: 16,589,327 tokens" />
 <img src="assets/harness-devin.svg" width="268" height="56" alt="Devin: 86,557 tokens" />
 </p>
 <h2>Models in my workflow</h2>
 <p><strong>9 identified models</strong> · Monthly tokens · January 2027</p>
-<p><img src="assets/model-usage.svg" width="760" alt="Most used models. 9 identified models in January 2027, ranked by monthly tokens. grok-4.7: 56,680,805; gpt-6-luna: 52,594,027; gemini-4-helium: 46,486,908; gpt-6.2-sol: 16,589,327; glm-5.3-flash: 15,722,165; gemini-4-neon: 7,817,170; glm-5.3: 5,523,726; mai-code-2-flash: 1,242,144; swe-2-flash-medium: 86,557" /></p>
+<p><img src="assets/model-usage.svg" width="760" alt="Most used models. 9 identified models in January 2027, ranked by monthly tokens. grok-4.7: 63,122,853; gpt-6-luna: 54,441,084; gemini-4-helium: 50,477,493; gpt-6.2-sol: 16,589,327; glm-5.3-flash: 15,722,165; gemini-4-neon: 7,928,484; glm-5.3: 5,523,726; mai-code-2-flash: 3,203,678; swe-2-flash-medium: 86,557" /></p>
 <details>
 <summary>Explore all 9 models</summary>
-<p><img src="assets/model-breakdown.svg" width="760" alt="All identified models. 9 identified models in January 2027, ranked by monthly tokens. grok-4.7: 56,680,805; gpt-6-luna: 52,594,027; gemini-4-helium: 46,486,908; gpt-6.2-sol: 16,589,327; glm-5.3-flash: 15,722,165; gemini-4-neon: 7,817,170; glm-5.3: 5,523,726; mai-code-2-flash: 1,242,144; swe-2-flash-medium: 86,557" /></p>
+<p><img src="assets/model-breakdown.svg" width="760" alt="All identified models. 9 identified models in January 2027, ranked by monthly tokens. grok-4.7: 63,122,853; gpt-6-luna: 54,441,084; gemini-4-helium: 50,477,493; gpt-6.2-sol: 16,589,327; glm-5.3-flash: 15,722,165; gemini-4-neon: 7,928,484; glm-5.3: 5,523,726; mai-code-2-flash: 3,203,678; swe-2-flash-medium: 86,557" /></p>
 </details>
-<p>Usage data from <a href="https://github.com/Javis603/token-monitor">Token Monitor</a> · 01 Jan 2027, 13:29 UTC</p>
+<p>Usage data from <a href="https://github.com/Javis603/token-monitor">Token Monitor</a> · 02 Jan 2027, 14:25 UTC</p>
 <p>
 <img src="assets/daily-tokens.svg" width="382" alt="Daily tokens. Peak on 21 Dec: 313,266,637 tokens." />
 <img src="assets/weekly-tokens.svg" width="382" alt="Weekly tokens. Peak on 23 Nov: 2,266,416,577 tokens." />
@@ -44,8 +44,8 @@
 </details>
 <details>
 <summary>Activity calendar and token totals</summary>
-<p><img src="assets/activity.svg" width="382" alt="Activity by day. 68 days with records. Outlined cells have no record." /></p>
-<p>209.3M today · 209.3M this month · 12.49B all time</p>
+<p><img src="assets/activity.svg" width="382" alt="Activity by day. 69 days with records. Outlined cells have no record." /></p>
+<p>9.2M today · 218.7M this month · 12.5B all time</p>
 </details>
 
 <h2>Toolbox</h2>
