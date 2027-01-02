@@ -14,31 +14,27 @@
 <p><a href="https://github.com/Get-Concord-AI/concord-mcp/pulls?q=is%3Apr+author%3Ajseramn">See all my Concord pull requests →</a></p>
 
 <h2>Harnesses in my workflow</h2>
-<p><strong>10 active harnesses</strong> · Monthly tokens · December 2026</p>
+<p><strong>6 active harnesses</strong> · Monthly tokens · January 2027</p>
 <p>
-<img src="assets/harness-devin.svg" width="268" height="56" alt="Devin: 2,914,003,878 tokens" />
-<img src="assets/harness-codex.svg" width="268" height="56" alt="Codex: 1,824,106,190 tokens" />
-<img src="assets/harness-opencode.svg" width="268" height="56" alt="OpenCode: 925,073,993 tokens" />
-<img src="assets/harness-cursor.svg" width="268" height="56" alt="cursor: 861,456,822 tokens" />
-<img src="assets/harness-grok.svg" width="268" height="56" alt="Grok Build: 531,824,364 tokens" />
-<img src="assets/harness-antigravity.svg" width="268" height="56" alt="Antigravity: 470,071,696 tokens" />
-<img src="assets/harness-pi.svg" width="268" height="56" alt="pi: 296,187,878 tokens" />
-<img src="assets/harness-copilot.svg" width="268" height="56" alt="GitHub Copilot: 14,113,831 tokens" />
-<img src="assets/harness-hermes.svg" width="268" height="56" alt="Hermes: 14,085,558 tokens" />
-<img src="assets/harness-junie.svg" width="268" height="56" alt="Junie: 403,413 tokens" />
+<img src="assets/harness-grok.svg" width="268" height="56" alt="Grok Build: 56,680,805 tokens" />
+<img src="assets/harness-antigravity.svg" width="268" height="56" alt="Antigravity: 54,304,078 tokens" />
+<img src="assets/harness-copilot.svg" width="268" height="56" alt="GitHub Copilot: 53,836,171 tokens" />
+<img src="assets/harness-opencode.svg" width="268" height="56" alt="OpenCode: 21,245,891 tokens" />
+<img src="assets/harness-codex.svg" width="268" height="56" alt="Codex: 16,589,327 tokens" />
+<img src="assets/harness-devin.svg" width="268" height="56" alt="Devin: 86,557 tokens" />
 </p>
 <h2>Models in my workflow</h2>
-<p><strong>45 identified models</strong> · Monthly tokens · December 2026</p>
-<p><img src="assets/model-usage.svg" width="760" alt="Most used models. 45 identified models in December 2026, ranked by monthly tokens. swe-2-1-max: 1,500,086,007; gpt-6.2-sol: 687,860,638; swe-2-flash-max: 680,440,850; deepseek-v4.1-flash: 648,269,861; gpt-6-luna: 570,286,110; gpt-5.6-luna: 529,287,869; grok-4.7: 483,693,516; cursor-auto: 294,508,225; swe-2-high: 257,857,578; grok-4.7-xhigh: 255,130,746; gemini-4-neon: 218,961,314; grok-4.7-high: 209,615,665" /></p>
+<p><strong>9 identified models</strong> · Monthly tokens · January 2027</p>
+<p><img src="assets/model-usage.svg" width="760" alt="Most used models. 9 identified models in January 2027, ranked by monthly tokens. grok-4.7: 56,680,805; gpt-6-luna: 52,594,027; gemini-4-helium: 46,486,908; gpt-6.2-sol: 16,589,327; glm-5.3-flash: 15,722,165; gemini-4-neon: 7,817,170; glm-5.3: 5,523,726; mai-code-2-flash: 1,242,144; swe-2-flash-medium: 86,557" /></p>
 <details>
-<summary>Explore all 45 models</summary>
-<p><img src="assets/model-breakdown.svg" width="760" alt="All identified models. 45 identified models in December 2026, ranked by monthly tokens. swe-2-1-max: 1,500,086,007; gpt-6.2-sol: 687,860,638; swe-2-flash-max: 680,440,850; deepseek-v4.1-flash: 648,269,861; gpt-6-luna: 570,286,110; gpt-5.6-luna: 529,287,869; grok-4.7: 483,693,516; cursor-auto: 294,508,225; swe-2-high: 257,857,578; grok-4.7-xhigh: 255,130,746; gemini-4-neon: 218,961,314; grok-4.7-high: 209,615,665; gemini-4-helium: 178,620,678; deepseek-v4.1-flash-fast: 150,240,704; gpt-6.3-astra: 141,435,941; swe-2-1: 137,136,263; swe-2-1-high: 134,279,815; swe-2-1-medium: 125,795,772; default: 72,372,462; deepseek-v4.1-flash-free: 66,333,441; gpt-6.1-terra: 61,820,361; gemini-helium-xhigh: 55,949,549; cursor-grok-4.6-high: 51,768,650; swe-2-flash-medium: 50,211,017; gpt-6.2-astra: 43,465,254; gpt-6-sol: 39,100,875; subq-savant-1.4-free: 37,959,109; gemini-4-hydrogen: 26,650,466; gemini-4-hydrogen-tiered-high: 24,726,635; swe-2-max: 22,933,863; minimax-m4: 21,745,185; gemini-4-hydrogen-tiered-xhigh: 20,361,677; gpt-6-astra: 13,272,895; mai-code-2-flash: 11,770,240; gemini-4-neon-high: 6,536,346; grok-4.7-medium: 5,227,334; upstage/solar-mini-4-5:free: 5,212,630; codex-auto-review: 5,133,879; grok-4-7-medium: 1,883,968; gemini-4-neon-medium: 1,434,132; gemini-4-carbon: 750,926; deepseek-v4-pro: 442,337; junie-lite/gpt-6-luna: 403,413; tools/summaries: 270,071; mimo-v2.6-flash-free: 83,356" /></p>
+<summary>Explore all 9 models</summary>
+<p><img src="assets/model-breakdown.svg" width="760" alt="All identified models. 9 identified models in January 2027, ranked by monthly tokens. grok-4.7: 56,680,805; gpt-6-luna: 52,594,027; gemini-4-helium: 46,486,908; gpt-6.2-sol: 16,589,327; glm-5.3-flash: 15,722,165; gemini-4-neon: 7,817,170; glm-5.3: 5,523,726; mai-code-2-flash: 1,242,144; swe-2-flash-medium: 86,557" /></p>
 </details>
-<p>Usage data from <a href="https://github.com/Javis603/token-monitor">Token Monitor</a> · 31 Dec 2026, 11:19 UTC</p>
+<p>Usage data from <a href="https://github.com/Javis603/token-monitor">Token Monitor</a> · 01 Jan 2027, 13:29 UTC</p>
 <p>
 <img src="assets/daily-tokens.svg" width="382" alt="Daily tokens. Peak on 21 Dec: 313,266,637 tokens." />
 <img src="assets/weekly-tokens.svg" width="382" alt="Weekly tokens. Peak on 23 Nov: 2,266,416,577 tokens." />
-<img src="assets/monthly-tokens.svg" width="382" alt="Monthly tokens. Peak on 01 Dec: 4,628,256,670 tokens." />
+<img src="assets/monthly-tokens.svg" width="382" alt="Monthly tokens. Peak on 01 Dec: 4,656,409,110 tokens." />
 </p>
 <details>
 <summary>Show estimated costs · daily, weekly and monthly</summary>
@@ -48,8 +44,8 @@
 </details>
 <details>
 <summary>Activity calendar and token totals</summary>
-<p><img src="assets/activity.svg" width="382" alt="Activity by day. 67 days with records. Outlined cells have no record." /></p>
-<p>49.6M today · 7.92B this month · 12.25B all time</p>
+<p><img src="assets/activity.svg" width="382" alt="Activity by day. 68 days with records. Outlined cells have no record." /></p>
+<p>209.3M today · 209.3M this month · 12.49B all time</p>
 </details>
 
 <h2>Toolbox</h2>
